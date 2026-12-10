@@ -30,14 +30,21 @@ public class StrukBelanja {
         System.out.print("Uang dibayar    : ");
         int uangDibayar = in.nextInt();
 
+        // Semua hasil hitungan disimpan di variabel dulu, baru ditampilkan
         int subtotal1 = harga1 * jumlah1;
         int subtotal2 = harga2 * jumlah2;
         int subtotal3 = harga3 * jumlah3;
         int totalBelanja = subtotal1 + subtotal2 + subtotal3;
         int kembalian = uangDibayar - totalBelanja;
 
-        System.out.println("Total belanja : " + totalBelanja);
-        System.out.println("Uang dibayar  : " + uangDibayar);
-        System.out.println("Kembalian     : " + kembalian);
+        System.out.println();
+        System.out.println("===== STRUK BELANJA =====");
+        System.out.printf("%-13s%d x %d  = %5d%n", nama1, jumlah1, harga1, subtotal1);
+        System.out.printf("%-13s%d x %d  = %5d%n", nama2, jumlah2, harga2, subtotal2);
+        System.out.printf("%-13s%d x %d  = %5d%n", nama3, jumlah3, harga3, subtotal3);
+        System.out.println("-------------------------");
+        System.out.printf("%-23s= %5d%n", "Total belanja", totalBelanja);
+        System.out.printf("%-23s= %5d%n", "Uang dibayar", uangDibayar);
+        System.out.printf("%-23s= %5d%n", "Kembalian", kembalian);
     }
 }
