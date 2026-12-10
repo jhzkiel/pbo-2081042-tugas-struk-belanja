@@ -27,12 +27,17 @@ public class StrukBelanja {
         System.out.print("Jumlah          : ");
         int jumlah3 = in.nextInt();
 
+        System.out.print("Uang dibayar    : ");
+        int uangDibayar = in.nextInt();
+
         int subtotal1 = harga1 * jumlah1;
         int subtotal2 = harga2 * jumlah2;
         int subtotal3 = harga3 * jumlah3;
+        int totalBelanja = subtotal1 + subtotal2 + subtotal3;
+        int kembalian = uangDibayar - totalBelanja;
 
-        System.out.println("Subtotal barang 1 : " + subtotal1);
-        System.out.println("Subtotal barang 2 : " + subtotal2);
-        System.out.println("Subtotal barang 3 : " + subtotal3);
+        System.out.println("Total belanja : " + totalBelanja);
+        System.out.println("Uang dibayar  : " + uangDibayar);
+        System.out.println("Kembalian     : " + kembalian);
     }
 }
